@@ -4,7 +4,7 @@
 
 A full-stack web application built with React, TypeScript, and Cloudflare Workers featuring authentication, session management, and CRUD operations — all deployed to the edge.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bureaufils/chad-customs-authority-agent-management-system-caams)
 
 ## Features
 
@@ -112,7 +112,7 @@ The app runs at `http://localhost:3000` with HMR and the Workers backend.
 
 ## Deployment
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bureaufils/chad-customs-authority-agent-management-system-caams)
 
 ### Manual Deployment
 
